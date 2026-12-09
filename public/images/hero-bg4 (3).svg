@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" rx="24" fill="#F4EBE0"/>
+  <circle cx="400" cy="300" r="190" fill="#FFFFFF" stroke="#E2D4C3" stroke-width="6"/>
+  <circle cx="400" cy="300" r="150" fill="#FCF8F2" stroke="#D9C5AE" stroke-width="2"/>
+  <circle cx="360" cy="270" r="46" fill="#B44323" opacity="0.9"/>
+  <circle cx="445" cy="295" r="38" fill="#E89B3C" opacity="0.9"/>
+  <circle cx="395" cy="345" r="32" fill="#5D7B52" opacity="0.9"/>
+  <rect x="130" y="210" width="16" height="180" rx="8" fill="#8C7667"/>
+  <rect x="654" y="210" width="16" height="180" rx="8" fill="#8C7667"/>
+  <text x="400" y="545" text-anchor="middle" fill="#6B5E55" font-family="sans-serif" font-size="22" font-weight="600">DineDesk Signature Table (Demo Visual)</text>
+</svg>
